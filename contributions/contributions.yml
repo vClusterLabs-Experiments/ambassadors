@@ -213,3 +213,18 @@ contributions:
       reviewer: hrittikhere
       rationale: Published a post on how to get tenant cluster nodes to pull from a local registry that uses a self-signed certificate, and includes a reproducible lab you can run yourself.
       approved_at: 2026-10-22T11:52:58Z
+  - id: vc-2026-0054
+    source_issue: 54
+    ambassador:
+      github_username: georgelza
+      github_user_id: 28488383
+    activity:
+      type: blog_post
+      title: Stacking Clusters
+      date: 2026-11-26
+      evidence_url: https://www.vcluster.com/blog/stacking-clusters-with-vcluster
+    scoring:
+      points: 20
+      reviewer: hrittikhere
+      rationale: Tutorial on Stacking Clusters
+      approved_at: 2026-12-09T05:49:35Z
