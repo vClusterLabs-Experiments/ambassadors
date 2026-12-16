@@ -213,6 +213,23 @@ contributions:
       reviewer: hrittikhere
       rationale: Published a post on how to get tenant cluster nodes to pull from a local registry that uses a self-signed certificate, and includes a reproducible lab you can run yourself.
       approved_at: 2026-10-22T11:52:58Z
+  - id: vc-2026-0056
+    source_issue: 56
+    ambassador:
+      github_username: Sagar2366
+      github_user_id: 26805882
+    activity:
+      type: meetup_talk
+      title: 'Spoke at IntelliCON 2026 on. A vCluster talk: "Let the Agent Break It: Testing AI SRE Agents in Disposable Virtual Kubernetes Clusters"'
+      date: 2026-10-24
+      evidence_url: https://globalai.community/e/hsbpakv9
+    scoring:
+      points: 20
+      reviewer: hrittikhere
+      rationale: |-
+        Meetup talk at IntelliCON 2026 (Global AI Hyderabad) on testing AI SRE agents in disposable
+          vCluster instances; slides confirm vCluster-centric content and demo
+      approved_at: 2026-12-16T08:35:39Z
   - id: vc-2026-0054
     source_issue: 54
     ambassador:
