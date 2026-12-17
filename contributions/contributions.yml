@@ -245,3 +245,18 @@ contributions:
       reviewer: hrittikhere
       rationale: Tutorial on Stacking Clusters
       approved_at: 2026-12-09T05:49:35Z
+  - id: vc-2026-0058
+    source_issue: 58
+    ambassador:
+      github_username: shkatara
+      github_user_id: 13725551
+    activity:
+      type: blog_post
+      title: One Prometheus to many tenant clusters
+      date: 2026-12-17
+      evidence_url: https://www.vcluster.com/blog/one-prometheus-many-tenant-clusters
+    scoring:
+      points: 20
+      reviewer: hrittikhere
+      rationale: Hands-on blog post on using one Prometheus to monitor multiple tenant vClusters, with tenant-scoped metrics, isolation checks, alert routing, and practical scaling limits.
+      approved_at: 2026-12-17T09:51:07Z
